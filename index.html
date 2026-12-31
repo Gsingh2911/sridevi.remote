@@ -555,13 +555,14 @@
 
   <script>
     var firebaseConfig = {
-      apiKey: "AIzaSyBF6Q2tzO2c6btMmiuNKYChLjIxE9e3nPU",
-      authDomain: "coolercraftpro.firebaseapp.com",
-      projectId: "coolercraftpro",
-      storageBucket: "coolercraftpro.firebasestorage.app",
-      messagingSenderId: "14162139652",
-      appId: "1:14162139652:web:e6149317962d123489b351",
-      measurementId: "G-DWXEQQVSZR"
+      apiKey: "AIzaSyC0Zqa-1rQn0CeETa3ce_jKsmBkL65eYCQ",
+      authDomain: "sridevi-tv-remote.firebaseapp.com",
+      databaseURL: "https://sridevi-tv-remote-default-rtdb.firebaseio.com",
+      projectId: "sridevi-tv-remote",
+      storageBucket: "sridevi-tv-remote.firebasestorage.app",
+      messagingSenderId: "839328470277",
+      appId: "1:839328470277:web:9f7d062d8e52437e47d36c",
+      measurementId: "G-DN6P5SNFKD"
     };
 
     var db = null;
@@ -1009,7 +1010,7 @@
         },
         function(err) {
           setProg(false, 0, "");
-          showToast("Storage blocked (" + (err && err.code ? err.code : "err") + ") - paste MP4 link below", true);
+          showToast("Storage not allowed (enable Blaze/Rules) - paste MP4 URL or GitHub file below", true);
         },
         function() {
           task.snapshot.ref.getDownloadURL().then(function(dlUrl) {
